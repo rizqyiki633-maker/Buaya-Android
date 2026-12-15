@@ -1,0 +1,36 @@
+
+# Android Studio
+*.iml
+/.idea/
+.DS_Store
+
+# Gradle dan build
+.gradle/
+**/build/
+.kotlin/
+local.properties
+/captures
+.externalNativeBuild/
+.cxx/
+
+# Signing dan keamanan
+*.jks
+*.keystore
+*.p12
+keystore.properties
+key.properties
+signing.properties
+.env
+.env.*
+
+# Hasil export aplikasi
+*.apk
+*.aab
+/app/release/
+/app/debug/
+output-metadata.json
+
+# File backup
+*.zip
+*.rar
+*.7z
